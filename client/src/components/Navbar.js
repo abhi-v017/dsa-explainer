@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { useAuth } from "../context/AuthContext";
-import { Code2, BookOpen, LogOut, LogIn, Menu, X, Bookmark, LayoutDashboard } from "lucide-react";
+import { Code2, LogOut, LogIn, Menu, X, Bookmark, LayoutDashboard } from "lucide-react";
 
 const Navbar = ({ currentPage, setCurrentPage }) => {
   const { user, signInWithGoogle, logOut } = useAuth();
